@@ -4,10 +4,20 @@ import { Car, Sparkles, ShieldCheck } from "lucide-react";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-black text-white">
-      
-      {/* NAVBAR */}
-      <nav className="flex items-center justify-between p-6 border-b border-white/10">
+    <main
+      className="relative min-h-screen overflow-hidden bg-black text-white"
+      style={{
+        backgroundImage: "url('/logo/jxdetailing-logo.png')",
+        backgroundPosition: "center",
+        backgroundSize: "contain",
+        backgroundRepeat: "no-repeat",
+      }}
+    >
+      <div className="absolute inset-0 bg-black/70" />
+
+      <div className="relative z-10">
+        {/* NAVBAR */}
+        <nav className="flex items-center justify-between p-6 border-b border-white/10">
         <h1 className="text-2xl font-bold">JX Detailing</h1>
 
         <Button>
@@ -82,7 +92,7 @@ export default function Home() {
         </Card>
 
       </section>
-
+      </div>
     </main>
   );
 }
